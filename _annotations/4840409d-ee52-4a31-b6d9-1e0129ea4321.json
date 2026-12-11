@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-BULL-F-00038/canvas/145"
+order: 2
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "Commedia Bullock F38 central text",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-11T13:34:01.138Z",
+            "modified": "2026-12-11T13:34:08.238Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-BULL-F-00038",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-BULL-F-00038/canvas/145",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=112.12385559082031,919.6683959960938,3788.1720428466797,1481.7205200195312"
+        }
+    },
+    "id": "4840409d-ee52-4a31-b6d9-1e0129ea4321.json",
+    "motivation": "commenting"
+}
