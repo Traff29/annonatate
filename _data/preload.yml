@@ -1,4 +1,11 @@
 images:
+- added: '2026-12-11 13:29:14.799639'
+  iiif: true
+  thumbnail: https://image.digitalcollections.manchester.ac.uk/iiif/PR-BULL-F-00038-000-00001.jp2
+  title: 'Dante: con l''espositione di Christoforo Landino, et di Alessandro Vellutello,
+    sopra la sua comedia dell''Inferno, del Purgatorio,... (F38)'
+  url: https://www.digitalcollections.manchester.ac.uk/iiif/PR-BULL-F-00038
+  user: Traff29
 - added: '2026-12-11 13:17:46.520510'
   iiif: true
   thumbnail: ''
