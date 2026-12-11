@@ -1,2 +1,9 @@
-images: []
+images:
+- added: '2026-12-11 12:39:33.564832'
+  iiif: true
+  thumbnail: ''
+  title: ''
+  url: https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-07295
+  user: Traff29
 settings: {}
+version: '2.1'
