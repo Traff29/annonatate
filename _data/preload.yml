@@ -1,4 +1,11 @@
 images:
+- added: '2026-12-12 10:25:33.112053'
+  iiif: true
+  thumbnail: https://image.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001-000-00001.jp2
+  title: "La Comedie de Dante, de l'Enfer, du Purgatoire et Paradis / Mise en ryme\
+    \ Franc\u031Coise et comme[n]tee par M. B. Grangier, conseiller... (R51741.1)"
+  url: https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001
+  user: Traff29
 - added: '2026-12-12 10:12:01.057312'
   iiif: true
   thumbnail: https://image.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-50893-000-00001.jp2
