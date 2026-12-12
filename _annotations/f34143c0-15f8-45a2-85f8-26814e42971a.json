@@ -1,0 +1,37 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/68"
+order: 3
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "17280 - Most of the text on these two pages is Landino\u2019s commentary",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T08:42:07.317Z",
+            "modified": "2026-12-12T08:42:11.629Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/68",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "SvgSelector",
+            "value": "<svg><polygon points=\"2204.30078125,2809.67724609375 3651.0751953125,2802.68798828125 3673.7900390625,4943.14501953125 956.7203369140625,4934.408203125 982.9299926757812,3920.967529296875 2223.521240234375,3912.23095703125\"></polygon></svg>"
+        }
+    },
+    "id": "f34143c0-15f8-45a2-85f8-26814e42971a.json",
+    "motivation": "commenting"
+}
