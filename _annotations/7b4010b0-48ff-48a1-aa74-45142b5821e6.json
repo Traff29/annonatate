@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/68"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "17280 - First Image of the Gates of Hell",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T08:37:57.327Z",
+            "modified": "2026-12-12T08:38:32.509Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/68",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=965.4569091796875,1039.6505126953125,2717.0697021484375,1584.8116455078125"
+        }
+    },
+    "id": "7b4010b0-48ff-48a1-aa74-45142b5821e6.json",
+    "motivation": "commenting"
+}
