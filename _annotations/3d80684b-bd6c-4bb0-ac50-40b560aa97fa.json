@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/MS-ITALIAN-00048/canvas/13"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "Italian MS 48: The book is open at the first lines of the Inferno, and a later hand has drawn in an initial capital and marginal floral decoration in pencil.",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T09:47:03.839Z",
+            "modified": "2026-12-12T09:47:09.973Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-ITALIAN-00048",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-ITALIAN-00048/canvas/13",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=199.38099670410156,586.9767456054688,729.9881439208984,698.9248657226562"
+        }
+    },
+    "id": "3d80684b-bd6c-4bb0-ac50-40b560aa97fa.json",
+    "motivation": "commenting"
+}
