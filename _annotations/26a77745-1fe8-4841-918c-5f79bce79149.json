@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-18443/canvas/9"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "18443 - This early print edition contains a unique manuscript title page. It seems to have been inspired by the engraved title page of a much later edition, the Sessa edition of 1564. The unknown artist has modified the title to remove the reference to the Vellutello commentary, as the 1484 edition only contains the Landino commentary. ",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T09:34:20.431Z",
+            "modified": "2026-12-12T09:35:40.449Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-18443",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-18443/canvas/9",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=52.22052764892578,318.59320068359375,4039.784843444824,5808.064514160156"
+        }
+    },
+    "id": "26a77745-1fe8-4841-918c-5f79bce79149.json",
+    "motivation": "commenting"
+}
