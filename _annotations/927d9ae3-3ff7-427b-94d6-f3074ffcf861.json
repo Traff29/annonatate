@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/69"
+order: 2
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "17280 - Second image from Inferno showing the Gates of Hell",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T08:43:37.749Z",
+            "modified": "2026-12-12T08:43:58.768Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/69",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=457.4890441894531,4857.52685546875,2739.785125732422,1544.62353515625"
+        }
+    },
+    "id": "927d9ae3-3ff7-427b-94d6-f3074ffcf861.json",
+    "motivation": "commenting"
+}
