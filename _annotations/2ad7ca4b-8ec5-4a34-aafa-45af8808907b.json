@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-07295/canvas/9"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "7295 - This is the first printed edition of the Commedia. Although innovatively printed with movable type, the first page shows hand-decoration and gilding reminiscent of manuscript books, which were still the prevalent book-form at this time. ",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T08:19:11.348Z",
+            "modified": "2026-12-12T08:19:14.021Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-07295",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-07295/canvas/9",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=101.97875213623047,339.5609130859375,2865.5913162231445,5046.2364501953125"
+        }
+    },
+    "id": "2ad7ca4b-8ec5-4a34-aafa-45af8808907b.json",
+    "motivation": "commenting"
+}
