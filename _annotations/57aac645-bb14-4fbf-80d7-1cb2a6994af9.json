@@ -1,0 +1,38 @@
+---
+canvas: "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Manchester~26~26~6384~272522/canvas/c1/page6"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "R17040 - This is the first printed Spanish translation, with commentary by Pedro Fern\u00e1ndez de Villegas. The frontispiece shows the coat of arms of Juana de Arag\u00f3n. Enriqueta Rylands was a native Spanish speaker, and kept this book with her at home until her death. ",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T10:43:14.231Z",
+            "modified": "2026-12-12T10:43:36.627Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Manchester~26~26~6384~272522/manifest",
+                "type": "Manifest"
+            },
+            "id": "https://luna.manchester.ac.uk/luna/servlet/iiif/m/Manchester~26~26~6384~272522/canvas/c1/page6",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=312.9625549316406,297.62542724609375,3781.1829528808594,5919.892639160156"
+        }
+    },
+    "id": "57aac645-bb14-4fbf-80d7-1cb2a6994af9.json",
+    "motivation": "commenting"
+}
