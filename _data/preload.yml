@@ -1,4 +1,10 @@
 images:
+- added: '2026-12-12 10:42:19.961355'
+  iiif: true
+  thumbnail: https://luna.manchester.ac.uk/luna/servlet/iiif/Manchester~26~26~6384~272522page0/full/!1024,1024/0/default.jpg
+  title: Unknown
+  url: https://luna.manchester.ac.uk/luna/servlet/iiif/m/Manchester~26~26~6384~272522/manifest
+  user: Traff29
 - added: '2026-12-12 10:25:33.112053'
   iiif: true
   thumbnail: https://image.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001-000-00001.jp2
