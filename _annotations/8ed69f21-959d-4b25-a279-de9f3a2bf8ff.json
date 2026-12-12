@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-50893/canvas/31"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "R50893 - Marcolini\u2019s woodcuts present the Inferno through an unusual and schematic birds\u2019 eye view of the circles of Hell. The souls undergoing their infernal torments are shown in each zone and the eye is drawn downwards into the next circle as if through a plughole",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T10:16:09.354Z",
+            "modified": "2026-12-12T10:16:19.287Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-50893",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-50893/canvas/31",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=334.35504150390625,377.4193420410156,3208.0641479492188,3760.2149353027344"
+        }
+    },
+    "id": "8ed69f21-959d-4b25-a279-de9f3a2bf8ff.json",
+    "motivation": "commenting"
+}
