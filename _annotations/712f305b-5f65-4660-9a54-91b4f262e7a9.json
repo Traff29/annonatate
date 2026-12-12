@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-R-64484/canvas/58"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "R64484 - This image shows two sequential moments as Dante and Virgil cross the threshold in the underworld. First, we see them outside, as they are about to pass through into Hell. ",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T09:15:20.109Z",
+            "modified": "2026-12-12T09:16:03.813Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-R-64484",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-R-64484/canvas/58",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=701.7095947265625,379.74908447265625,3410.7528076171875,5067.204040527344"
+        }
+    },
+    "id": "712f305b-5f65-4660-9a54-91b4f262e7a9.json",
+    "motivation": "commenting"
+}
