@@ -4,21 +4,27 @@ order: 1
 ---
 {
     "@context": "http://www.w3.org/ns/anno.jsonld",
-    "type": "Annotation",
     "body": [
         {
-            "type": "TextualBody",
-            "value": "R51741 - Dedicated to King Henry IV of France",
-            "purpose": "commenting",
+            "created": "2026-12-12T10:28:53.703Z",
             "creator": {
                 "id": "Traff29",
                 "name": "Traff29"
             },
-            "created": "2026-12-12T10:28:53.703Z",
-            "modified": "2026-12-12T10:29:10.830Z"
+            "modified": "2026-12-12T10:32:54.419Z",
+            "purpose": "commenting",
+            "type": "TextualBody",
+            "value": "R51741 - Dedicated to King Henri IV of France"
         }
     ],
+    "id": "6c283ade-0ca8-435b-9a57-e3a55943ee06.json",
+    "motivation": "commenting",
     "target": {
+        "selector": {
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "type": "FragmentSelector",
+            "value": "xywh=269.2527770996094,430.421142578125,3096.2362365722656,5423.655517578125"
+        },
         "source": {
             "partOf": {
                 "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001",
@@ -26,13 +32,7 @@ order: 1
             },
             "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001/canvas/12",
             "type": "Canvas"
-        },
-        "selector": {
-            "type": "FragmentSelector",
-            "conformsTo": "http://www.w3.org/TR/media-frags/",
-            "value": "xywh=269.2527770996094,430.421142578125,3096.2362365722656,5423.655517578125"
         }
     },
-    "id": "6c283ade-0ca8-435b-9a57-e3a55943ee06.json",
-    "motivation": "commenting"
+    "type": "Annotation"
 }
