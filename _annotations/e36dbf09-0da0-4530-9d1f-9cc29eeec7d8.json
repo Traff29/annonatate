@@ -3,21 +3,27 @@ canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00
 order: 2
 ---
 {
-    "type": "Annotation",
+    "@context": "http://www.w3.org/ns/anno.jsonld",
     "body": [
         {
-            "type": "TextualBody",
-            "value": "R51741 - Portrait of Henry IV of France",
-            "purpose": "commenting",
+            "created": "2026-12-12T10:32:13.301Z",
             "creator": {
                 "id": "Traff29",
                 "name": "Traff29"
             },
-            "created": "2026-12-12T10:32:13.301Z",
-            "modified": "2026-12-12T10:32:23.263Z"
+            "modified": "2026-12-12T10:32:47.808Z",
+            "purpose": "commenting",
+            "type": "TextualBody",
+            "value": "R51741 - Portrait of Henri IV of France"
         }
     ],
+    "id": "e36dbf09-0da0-4530-9d1f-9cc29eeec7d8.json",
+    "motivation": "commenting",
     "target": {
+        "selector": {
+            "type": "SvgSelector",
+            "value": "<svg><circle cx=\"1812.1288833618164\" cy=\"2613.104705810547\" r=\"1917.6745910644531\"></circle></svg>"
+        },
         "source": {
             "partOf": {
                 "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001",
@@ -25,13 +31,7 @@ order: 2
             },
             "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001/canvas/12",
             "type": "Canvas"
-        },
-        "selector": {
-            "type": "SvgSelector",
-            "value": "<svg><circle cx=\"1812.1288833618164\" cy=\"2613.104705810547\" r=\"1917.6745910644531\"></circle></svg>"
         }
     },
-    "@context": "http://www.w3.org/ns/anno.jsonld",
-    "id": "e36dbf09-0da0-4530-9d1f-9cc29eeec7d8.json",
-    "motivation": "commenting"
+    "type": "Annotation"
 }
