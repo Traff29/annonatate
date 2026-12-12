@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001/canvas/12"
+order: 2
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "R51741 - Portrait of Henry Vi of France",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T10:29:33.752Z",
+            "modified": "2026-12-12T10:29:42.536Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-51741-00001/canvas/12",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=506.88677978515625,765.9049682617188,2795.6989135742188,3906.9890747070312"
+        }
+    },
+    "id": "a954abc0-7757-4c6c-9229-bf711e82968b.json",
+    "motivation": "commenting"
+}
