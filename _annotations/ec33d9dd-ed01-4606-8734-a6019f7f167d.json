@@ -1,0 +1,37 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/MS-ITALIAN-00048/canvas/13"
+order: 2
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "Italian MS 48: Written on vellum in an italic hand, this manuscript suggests the style of the printed editions (known as Aldines) published by Aldo Manuzio. It has single columns of neat text and no commentary.",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-12T09:47:41.541Z",
+            "modified": "2026-12-12T09:48:02.554Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-ITALIAN-00048",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/MS-ITALIAN-00048/canvas/13",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "SvgSelector",
+            "value": "<svg><polygon points=\"906.0714111328125,548.1475830078125 2808.699951171875,540.3818359375 2657.266357421875,5162.34521484375 94.54240417480469,5210.88134765625 172.20071411132812,1211.47900390625 929.369140625,1250.30810546875\"></polygon></svg>"
+        }
+    },
+    "id": "ec33d9dd-ed01-4606-8734-a6019f7f167d.json",
+    "motivation": "commenting"
+}
