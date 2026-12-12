@@ -1,4 +1,11 @@
 images:
+- added: '2026-12-12 10:12:01.057312'
+  iiif: true
+  thumbnail: https://image.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-50893-000-00001.jp2
+  title: La Comedia di Dante Aligieri [sic] con la noua espositione di Alessandro
+    Vellutello (R50893)
+  url: https://www.digitalcollections.manchester.ac.uk/iiif/PR-LLOY-R-50893
+  user: Traff29
 - added: '2026-12-12 09:43:25.400503'
   iiif: true
   thumbnail: ''
