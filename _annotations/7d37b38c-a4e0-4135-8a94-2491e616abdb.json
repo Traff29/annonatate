@@ -1,0 +1,37 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-R-64484/canvas/44"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "R64484 - Detail from Commedia",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-13T09:03:10.477Z",
+            "modified": "2026-12-13T09:03:22.987Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-R-64484",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-R-64484/canvas/44",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "SvgSelector",
+            "value": "<svg><polygon points=\"3378.591552734375,1311.0662841796875 2714.613037109375,1311.0662841796875 2670.93017578125,1895.833251953125 2164.209716796875,1895.833251953125 2190.41943359375,2786.96240234375 3431.0107421875,2813.171875\"></polygon></svg>"
+        }
+    },
+    "id": "7d37b38c-a4e0-4135-8a94-2491e616abdb.json",
+    "motivation": "commenting"
+}
