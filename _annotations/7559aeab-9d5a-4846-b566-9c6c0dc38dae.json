@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/80"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "17280 - Detail of illustration to Inferno IV, showing Dante and Virgil with the virtuous pagans in Limbo, in Commedia ",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-13T08:20:32.118Z",
+            "modified": "2026-12-13T08:21:43.166Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/80",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=1030.854736328125,3911.648681640625,2603.49462890625,1471.236572265625"
+        }
+    },
+    "id": "7559aeab-9d5a-4846-b566-9c6c0dc38dae.json",
+    "motivation": "commenting"
+}
