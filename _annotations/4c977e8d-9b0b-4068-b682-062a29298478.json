@@ -1,0 +1,38 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-SPCC-R-52852/canvas/605"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "R52852 - A cutaway diagram of the upper level of Hell",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-13T08:52:33.472Z",
+            "modified": "2026-12-13T08:52:58.092Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-SPCC-R-52852",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-SPCC-R-52852/canvas/605",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "FragmentSelector",
+            "conformsTo": "http://www.w3.org/TR/media-frags/",
+            "value": "xywh=77.88710021972656,286.5591125488281,3564.5159759521484,5193.010711669922"
+        }
+    },
+    "id": "4c977e8d-9b0b-4068-b682-062a29298478.json",
+    "motivation": "commenting"
+}
