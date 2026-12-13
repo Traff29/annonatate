@@ -1,0 +1,37 @@
+---
+canvas: "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/332"
+order: 1
+---
+{
+    "@context": "http://www.w3.org/ns/anno.jsonld",
+    "type": "Annotation",
+    "body": [
+        {
+            "type": "TextualBody",
+            "value": "17280 - Reader intervention on Inferno XXXIII",
+            "purpose": "commenting",
+            "creator": {
+                "id": "Traff29",
+                "name": "Traff29"
+            },
+            "created": "2026-12-13T08:39:52.989Z",
+            "modified": "2026-12-13T08:40:35.349Z"
+        }
+    ],
+    "target": {
+        "source": {
+            "partOf": {
+                "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280",
+                "type": "Manifest"
+            },
+            "id": "https://www.digitalcollections.manchester.ac.uk/iiif/PR-INCU-17280/canvas/332",
+            "type": "Canvas"
+        },
+        "selector": {
+            "type": "SvgSelector",
+            "value": "<svg><polygon points=\"903.3009643554688,2860.931884765625 2489.85986328125,2846.953369140625 2467.14501953125,3634.408447265625 1200.343994140625,3581.9892578125 1156.6611328125,3940.18798828125 536.365478515625,3905.241943359375\"></polygon></svg>"
+        }
+    },
+    "id": "66a5932c-0698-4905-bd9d-8c8abe987d9e.json",
+    "motivation": "commenting"
+}
